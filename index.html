@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ceria Counseling Center</title>
+<meta name="description" content="Layanan Bimbingan dan Konseling yang aman, nyaman, dan profesional.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{pri:'#1f4fa8',pri2:'#3b82d6',ink:'#12306b',soft:'#dbeafe'},fontFamily:{head:['Poppins','sans-serif'],body:['Nunito','system-ui','sans-serif']}}}}
+</script>
+<style type="text/tailwindcss">
+@layer components{
+ .wrap{@apply max-w-6xl mx-auto px-5}
+ .sec{@apply scroll-mt-16 py-16}
+ .btn{@apply inline-block cursor-pointer rounded-full px-6 py-2.5 font-head font-semibold text-sm text-white text-center bg-gradient-to-br from-pri2 to-pri shadow-md hover:brightness-110 transition focus-visible:outline focus-visible:outline-4 focus-visible:outline-pri2/50}
+ .btn-o{@apply inline-block cursor-pointer rounded-full px-6 py-2.5 font-head font-semibold text-sm text-center text-pri bg-white border-2 border-pri hover:bg-soft transition dark:bg-transparent dark:text-sky-200 dark:border-sky-300 dark:hover:bg-white/10}
+ .card{@apply rounded-3xl bg-white dark:bg-[#15244a] border border-blue-100 dark:border-[#26407a] p-5 shadow-lg shadow-blue-900/5}
+ .tag{@apply inline-block rounded-full bg-soft text-pri dark:bg-[#1e3563] dark:text-sky-200 text-[11px] font-bold px-3 py-0.5}
+ .inp{@apply w-full rounded-xl border border-blue-200 dark:border-[#26407a] bg-slate-50 dark:bg-[#0e1a33] px-4 py-2.5 text-ink dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-pri2}
+ .lbl{@apply block font-head text-xs font-semibold text-ink dark:text-slate-100 mt-3 mb-1.5}
+ .eb{@apply text-xs font-bold tracking-widest text-pri2}
+ .h2{@apply font-head font-bold text-3xl text-ink dark:text-white mt-1}
+ .tabbtn{@apply rounded-full border border-blue-200 dark:border-[#26407a] bg-white dark:bg-[#15244a] text-pri dark:text-sky-200 px-4 py-1.5 text-xs font-semibold transition}
+ .tabbtn.on{@apply bg-pri text-white border-pri dark:bg-pri2 dark:text-white}
+ .nl{@apply px-4 py-1.5 rounded-full text-sm font-semibold hover:bg-pri hover:text-white transition}
+ .nl.on{@apply bg-pri text-white}
+}
+.fl{animation:fl 4s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.fl{animation:none}html{scroll-behavior:auto}}
+.art svg{width:100%;height:100%;display:block}
+body.lock{overflow:hidden}
+</style>
+</head>
+<body class="bg-[#eef5ff] dark:bg-[#0e1a33] text-slate-600 dark:text-slate-300 font-body leading-relaxed antialiased">
+
+<header class="sticky top-0 z-30 bg-white/90 dark:bg-[#15244a]/90 backdrop-blur border-b border-blue-100 dark:border-[#26407a]">
+ <div class="wrap h-16 flex items-center justify-between gap-3">
+  <a href="#beranda" class="flex items-center gap-2 font-head font-bold text-ink dark:text-white">
+   <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-pri2 to-pri text-white grid place-items-center">♡</span>
+   <span class="leading-none">Ceria<small class="block text-[10px] text-pri2 font-semibold">COUNSELING CENTER</small></span></a>
+  <nav id="dn" class="hidden md:flex gap-1" aria-label="Navigasi utama"></nav>
+  <div class="flex items-center gap-2">
+   <a href="#daftar" class="btn hidden sm:inline-block">Mulai Konseling</a>
+   <button id="mb" class="md:hidden w-10 h-10 rounded-xl border border-blue-200 dark:border-[#26407a] text-ink dark:text-white text-xl" aria-label="Buka menu" aria-expanded="false" aria-controls="mn">☰</button>
+  </div></div>
+ <nav id="mn" class="hidden md:hidden border-t border-blue-100 dark:border-[#26407a] px-5 py-3 grid gap-1" aria-label="Menu seluler"></nav>
+</header>
+
+<main>
+<!-- BERANDA -->
+<section id="beranda" class="relative overflow-hidden pt-14 pb-24 bg-gradient-to-br from-blue-100 via-amber-50 to-rose-100 dark:from-[#16294f] dark:via-[#1b2a55] dark:to-[#2a2347]">
+ <i class="absolute -top-16 -left-14 w-56 h-56 rounded-full bg-amber-300/50"></i>
+ <i class="absolute bottom-6 left-[42%] w-36 h-36 rounded-full bg-pink-300/50"></i>
+ <i class="absolute top-1/4 -right-8 w-32 h-32 rounded-full bg-emerald-300/50"></i>
+ <div class="wrap relative grid md:grid-cols-2 gap-8 items-center">
+  <div>
+   <span class="inline-block rounded-full bg-white border border-amber-300 px-4 py-1 text-xs font-bold text-pri">🌈 Ruang aman, tanpa login</span>
+   <h1 class="font-head font-bold text-4xl md:text-5xl leading-tight text-ink dark:text-white mt-4 mb-3">Temukan Ruang Aman untuk <span class="bg-gradient-to-t from-amber-300/80 from-40% to-transparent to-40%">Cerita</span> dan Bertumbuh.</h1>
+   <p class="max-w-md">Ceria Counseling Center hadir sebagai teman terbaikmu dalam memahami diri, menghadapi masalah, dan mengembangkan potensi.</p>
+   <p class="mt-5 flex flex-wrap gap-3"><a href="#daftar" class="btn">Mulai Konseling</a><a href="#layanan" class="btn-o">Jelajahi Layanan</a></p>
+   <p class="mt-5 inline-flex items-center gap-2 rounded-2xl bg-white dark:bg-[#15244a] border border-blue-100 dark:border-[#26407a] px-4 py-2 text-sm">💻 Layanan konseling online dan tatap muka</p><br>
+   <p class="mt-2 inline-flex items-center gap-3 rounded-2xl bg-white dark:bg-[#15244a] border border-blue-100 dark:border-[#26407a] px-4 py-2 text-sm">🕘 <span>Jam operasional<br><b class="text-ink dark:text-white">Senin – Jumat, 09.00 – 15.00 WIB</b></span></p>
+   <p class="mt-4 text-sm">♥ Kamu tidak sendiri, kami siap mendengarkan.</p>
+  </div>
+  <div class="art rounded-[2rem] bg-white/70 dark:bg-white/10 border-4 border-white dark:border-white/20 p-3 shadow-2xl shadow-blue-900/10 aspect-[1.2]"><svg viewBox="0 0 360 300" width="100%" role="img" aria-label="Ilustrasi dua teman bercerita bersama maskot awan">
+<circle cx="62" cy="62" r="30" fill="#ffd166"/><g stroke="#ffd166" stroke-width="4" stroke-linecap="round"><path d="M62 14v10M62 100v10M14 62h10M100 62h10M28 28l7 7M89 89l7 7M96 28l-7 7M35 89l-7 7"/></g>
+<g class="fl"><ellipse cx="200" cy="88" rx="80" ry="40" fill="#fff"/><circle cx="150" cy="78" r="32" fill="#fff"/><circle cx="236" cy="74" r="36" fill="#fff"/><circle cx="188" cy="62" r="34" fill="#fff"/><circle cx="180" cy="86" r="4.5" fill="#12306b"/><circle cx="222" cy="86" r="4.5" fill="#12306b"/><path d="M186 98q15 15 30 0" fill="none" stroke="#12306b" stroke-width="3.5" stroke-linecap="round"/><circle cx="168" cy="98" r="7" fill="#ff8fa3" opacity=".7"/><circle cx="234" cy="98" r="7" fill="#ff8fa3" opacity=".7"/></g>
+<path class="fl" d="M300 40c-8-12-26 2-12 15l12 11 12-11c14-13-4-27-12-15z" fill="#ff6b8a"/>
+<text x="300" y="150" font-size="26" fill="#ffd166" class="fl">✦</text><text x="40" y="150" font-size="20" fill="#7fe0c3" class="fl">✦</text>
+<ellipse cx="180" cy="280" rx="160" ry="16" fill="#7fe0c3" opacity=".6"/>
+<g><circle cx="115" cy="172" r="24" fill="#f2c9a5"/><path d="M91 170a24 24 0 0148 0z" fill="#3a2a1e"/><rect x="88" y="196" width="54" height="84" rx="26" fill="#3b82d6"/></g>
+<g><circle cx="245" cy="172" r="24" fill="#e8b48c"/><path d="M221 176a24 24 0 0148 0v14h-48z" fill="#5b3a29"/><rect x="218" y="196" width="54" height="84" rx="26" fill="#ff8fa3"/></g>
+<g><path d="M318 280v-50" stroke="#2f9e6e" stroke-width="5"/><ellipse cx="306" cy="232" rx="14" ry="8" fill="#43c08b" transform="rotate(-30 306 232)"/><ellipse cx="330" cy="244" rx="14" ry="8" fill="#43c08b" transform="rotate(30 330 244)"/></g></svg></div>
+ </div>
+ <svg class="absolute bottom-[-1px] left-0 w-full h-12 text-[#eef5ff] dark:text-[#0e1a33]" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30Q360 70 720 30T1440 30V60H0Z" fill="currentColor"/></svg>
+</section>
+
+<!-- TENTANG -->
+<section id="tentang" class="sec"><div class="wrap grid md:grid-cols-2 gap-10 items-center">
+ <div class="art rounded-[2rem] bg-gradient-to-br from-soft to-white dark:from-[#1e3563] dark:to-[#15244a] aspect-[1.1] grid place-items-center"><svg viewBox="0 0 300 200" width="75%" aria-hidden="true"><circle cx="90" cy="90" r="28" fill="#f2c9a5"/><rect x="62" y="120" width="56" height="62" rx="24" fill="#1e3a8a"/><circle cx="150" cy="80" r="28" fill="#e8b48c"/><rect x="122" y="110" width="56" height="72" rx="24" fill="#3b82d6"/><circle cx="212" cy="90" r="28" fill="#c58c6a"/><rect x="184" y="120" width="56" height="62" rx="24" fill="#1e3a8a"/></svg></div>
+ <div>
+  <span class="eb">TENTANG KAMI</span><h2 class="h2 mb-3">Ceria Counseling Center</h2>
+  <p>Ceria Counseling Center merupakan layanan Bimbingan dan Konseling yang hadir untuk memberikan ruang aman, nyaman, dan profesional bagi setiap individu dalam memahami diri, menghadapi berbagai permasalahan, serta mengembangkan potensi yang dimiliki.</p>
+  <div class="grid sm:grid-cols-2 gap-4 my-5 text-sm">
+   <div class="card"><h4 class="font-head font-semibold text-ink dark:text-white mb-1">Visi</h4>Menjadi ruang layanan konseling yang aman, nyaman, profesional, dan mudah diakses oleh setiap individu.</div>
+   <div class="card"><h4 class="font-head font-semibold text-ink dark:text-white mb-1">Misi</h4><ol class="list-decimal pl-5 space-y-1"><li>Memberikan layanan bimbingan dan konseling yang responsif dan profesional.</li><li>Membantu individu memahami diri serta mengembangkan potensi.</li><li>Mendukung kesejahteraan psikologis klien.</li><li>Membangun hubungan konseling yang didasarkan pada empati, kepercayaan, dan kerahasiaan.</li></ol></div>
+  </div>
+  <h4 class="font-head font-semibold text-ink dark:text-white mb-2">Nilai Layanan</h4>
+  <div class="flex flex-wrap gap-2" id="vals"></div>
+ </div></div></section>
+
+<!-- LAYANAN -->
+<section id="layanan" class="sec bg-white dark:bg-[#15244a]/50"><div class="wrap">
+ <div class="text-center mb-9"><span class="eb">OUR SERVICES</span><h2 class="h2">Layanan Utama Kami</h2><p class="max-w-xl mx-auto mt-2">Pilih layanan yang paling sesuai dengan kebutuhanmu. Semua layanan dapat didaftar langsung tanpa membuat akun.</p></div>
+ <div id="svc" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div></div></section>
+
+<!-- KONSELOR -->
+<section id="konselor" class="sec"><div class="wrap">
+ <div class="text-center mb-9"><span class="eb">OUR COUNSELORS</span><h2 class="h2">Kenali Konselor Kami</h2><p class="max-w-xl mx-auto mt-2">Konselor yang siap mendengarkan dengan empati dan menjaga kerahasiaan ceritamu.</p></div>
+ <div id="cns" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div></div></section>
+
+<!-- ARTIKEL -->
+<section id="artikel" class="sec bg-white dark:bg-[#15244a]/50"><div class="wrap">
+ <div class="text-center mb-9"><span class="eb">PSIKOEDUKASI</span><h2 class="h2">Pusat Artikel</h2><p class="max-w-xl mx-auto mt-2">Bacaan ringan seputar bidang pribadi, sosial, belajar, karier, dan keluarga. Gratis dan bisa dibaca kapan saja.</p></div>
+ <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+  <div id="tabs" class="flex flex-wrap gap-2" role="tablist"></div>
+  <input id="q" type="search" class="inp max-w-xs" placeholder="Cari artikel..." aria-label="Cari artikel"></div>
+ <div id="arts" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+ <p class="text-center mt-7"><button id="more" class="btn-o">Tampilkan Lebih Banyak</button></p></div></section>
+
+<!-- PENDAFTARAN -->
+<section id="daftar" class="sec"><div class="wrap">
+ <div class="text-center mb-9"><span class="eb">PENDAFTARAN</span><h2 class="h2">Mulai Konseling</h2><p class="max-w-xl mx-auto mt-2">Isi data singkat di bawah. Setelah menekan tombol, pesan terisi otomatis dan dikirim lewat WhatsApp ke konselor pilihanmu.</p></div>
+ <form class="card max-w-2xl mx-auto grid sm:grid-cols-2 gap-x-4 p-7" onsubmit="return false">
+  <div><label class="lbl" for="rn">Nama</label><input id="rn" class="inp" placeholder="Nama kamu" autocomplete="name"></div>
+  <div><label class="lbl" for="rk">WhatsApp atau Email</label><input id="rk" class="inp" placeholder="08xxxxxxxxxx atau nama@email.com"></div>
+  <div><label class="lbl" for="rl">Layanan</label><select id="rl" class="inp"></select></div>
+  <div><label class="lbl" for="rc">Konselor</label><select id="rc" class="inp"><option value="">Biar admin yang menentukan</option></select></div>
+  <div class="sm:col-span-2"><label class="lbl" for="rm">Bentuk konseling</label><select id="rm" class="inp"><option>Online</option><option>Tatap muka</option></select></div>
+  <div class="sm:col-span-2"><label class="lbl" for="rp">Cerita singkat (opsional)</label><textarea id="rp" rows="3" class="inp" placeholder="Ceritakan secara singkat apa yang ingin dibahas"></textarea></div>
+  <a id="rsend" href="#daftar" target="_blank" rel="noopener" class="btn sm:col-span-2 mt-5">Daftar via WhatsApp</a>
+  <p id="rnote" class="sm:col-span-2 text-xs mt-2" aria-live="polite"></p>
+ </form></div></section>
+
+<!-- EVALUASI -->
+<section id="evaluasi" class="pb-16"><div class="wrap">
+ <div class="rounded-[2rem] bg-gradient-to-br from-pri to-pri2 text-center text-white px-6 py-10">
+  <h2 class="font-head font-bold text-3xl">Formulir Evaluasi Layanan</h2>
+  <p class="max-w-lg mx-auto my-3 text-blue-50">Sudah mengikuti konseling? Ceritakan pengalamanmu lewat formulir singkat ini. Masukanmu membantu kami menjadi lebih baik.</p>
+  <a id="gform" target="_blank" rel="noopener" class="inline-block rounded-full bg-white text-pri font-head font-semibold text-sm px-7 py-3 hover:bg-soft transition">Isi Formulir Evaluasi</a></div></div></section>
+
+<!-- KONTAK -->
+<section id="kontak" class="sec bg-white dark:bg-[#15244a]/50"><div class="wrap">
+ <div class="text-center mb-9"><span class="eb">CONTACT US</span><h2 class="h2">Hubungi Kami</h2><p class="max-w-xl mx-auto mt-2">Ada pertanyaan sebelum mendaftar? Admin kami siap membantu.</p></div>
+ <div class="grid md:grid-cols-2 gap-6">
+  <div class="grid gap-4 content-start">
+   <div class="card">📍 <b class="text-ink dark:text-white">Ceria Counseling Center</b><br>Semarang, Jawa Tengah</div>
+   <div class="card"><h4 class="font-head font-semibold text-ink dark:text-white mb-3">Narahubung Admin</h4>
+    <div class="grid sm:grid-cols-2 gap-3 text-sm">
+     <div class="rounded-2xl bg-slate-50 dark:bg-[#0e1a33] p-3">Admin 1<br><b class="text-ink dark:text-white">Nova</b><br>08199987101<a class="mt-2 block rounded-full bg-green-600 py-2 text-center text-xs font-bold text-white hover:bg-green-700" target="_blank" rel="noopener" href="https://wa.me/628199987101">WhatsApp Nova</a></div>
+     <div class="rounded-2xl bg-slate-50 dark:bg-[#0e1a33] p-3">Admin 2<br><b class="text-ink dark:text-white">Fara</b><br>088214881763<a class="mt-2 block rounded-full bg-green-600 py-2 text-center text-xs font-bold text-white hover:bg-green-700" target="_blank" rel="noopener" href="https://wa.me/6288214881763">WhatsApp Fara</a></div></div></div>
+   <div class="card flex items-center gap-3">📷 <span class="flex-1"><b class="text-ink dark:text-white">Instagram</b><br>@ceriacounselingcenter</span><a class="btn-o !px-4 !py-1.5 text-xs" target="_blank" rel="noopener" href="https://instagram.com/ceriacounselingcenter">Kunjungi</a></div>
+  </div>
+  <form id="cf" class="card p-7" onsubmit="return false"><h3 class="font-head font-semibold text-lg text-ink dark:text-white">Kirim Pesan atau Pertanyaan</h3>
+   <label class="lbl" for="n">Nama</label><input id="n" class="inp" placeholder="Nama kamu">
+   <label class="lbl" for="k">WhatsApp atau Email</label><input id="k" class="inp" placeholder="08xxxxxxxxxx atau nama@email.com">
+   <label class="lbl" for="p">Pesan</label><textarea id="p" rows="4" class="inp" placeholder="Tulis pertanyaan atau pesanmu di sini"></textarea>
+   <button id="send" class="btn w-full mt-5">Kirim Pesan</button><p id="note" class="text-xs mt-2" aria-live="polite"></p></form>
+ </div></div></section>
+
+<!-- PRIVASI -->
+<section class="sec"><div class="wrap">
+ <div class="text-center mb-9"><span class="eb">PRIVASI &amp; ETIKA</span><h2 class="h2">Kebijakan Privasi dan Etika Konseling</h2><p class="max-w-xl mx-auto mt-2">Rasa aman adalah syarat utama konseling. Berikut komitmen kami terhadapmu.</p></div>
+ <div id="prv" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div></div></section>
+</main>
+
+<footer class="bg-ink text-blue-100 pt-12 pb-5 text-sm"><div class="wrap">
+ <div class="grid md:grid-cols-4 gap-8">
+  <div class="md:col-span-1"><div class="flex items-center gap-2 font-head font-bold text-white mb-2"><span class="w-9 h-9 rounded-xl bg-pri2 grid place-items-center">♡</span>Ceria Counseling Center</div><p>Layanan Bimbingan dan Konseling yang menyediakan ruang aman, nyaman, dan profesional untuk memahami diri dan bertumbuh.</p></div>
+  <div><h4 class="font-head font-semibold text-white mb-2">Navigasi Cepat</h4><div id="fn" class="grid gap-1"></div></div>
+  <div><h4 class="font-head font-semibold text-white mb-2">Layanan</h4><div id="fs" class="grid gap-1"></div></div>
+  <div><h4 class="font-head font-semibold text-white mb-2">Kontak</h4>Semarang, Jawa Tengah<br>Nova: 08199987101<br>Fara: 088214881763<br>@ceriacounselingcenter</div></div>
+ <p class="text-center font-head font-semibold text-white mt-9 mb-4">“Kamu Tidak Sendiri, Ceria Counseling Center Selalu Ada Untukmu.”</p>
+ <div class="flex flex-wrap justify-between gap-2 text-xs"><span>© 2026 Ceria Counseling Center. Seluruh hak dilindungi.</span><span>Kebijakan Privasi · Your Safe Space to Grow</span></div></div></footer>
+
+<dialog id="dm" aria-label="Detail layanan" class="rounded-3xl p-0 w-[calc(100%-2rem)] max-w-xl max-h-[90vh] overflow-auto bg-white dark:bg-[#15244a] text-slate-600 dark:text-slate-300 backdrop:bg-slate-900/60"><div id="dmb"></div></dialog>
+
+<script src="ceria-data.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const H3="font-head font-semibold text-ink dark:text-white";
+const LINKS=[["beranda","Beranda"],["tentang","Tentang Kami"],["layanan","Layanan"],["konselor","Konselor"],["artikel","Artikel"],["kontak","Kontak"]];
+
+/* ---------- Navigasi ---------- */
+$("#dn").innerHTML=LINKS.map(l=>`<a class="nl" href="#${l[0]}">${l[1]}</a>`).join("");
+$("#mn").innerHTML=LINKS.map(l=>`<a class="nl" href="#${l[0]}">${l[1]}</a>`).join("")+`<a class="btn mt-2" href="#daftar">Mulai Konseling</a>`;
+$("#fn").innerHTML=LINKS.map(l=>`<a class="hover:text-white" href="#${l[0]}">${l[1]}</a>`).join("");
+$("#fs").innerHTML=SERVICES.map(s=>`<a class="hover:text-white" href="#layanan">${s.t}</a>`).join("");
+$("#vals").innerHTML=["Empati","Kerahasiaan","Profesionalitas","Keterbukaan","Kepedulian"].map(v=>`<span class="tag !text-sm !px-4 !py-1">${v}</span>`).join("");
+const mb=$("#mb"),mn=$("#mn");
+const menu=o=>{mn.classList.toggle("hidden",!o);mb.setAttribute("aria-expanded",o);mb.textContent=o?"✕":"☰"};
+mb.onclick=()=>menu(mn.classList.contains("hidden"));
+mn.onclick=e=>{if(e.target.closest("a"))menu(false)};
+const spy=()=>{let cur="beranda";LINKS.forEach(l=>{if($("#"+l[0]).getBoundingClientRect().top<120)cur=l[0]});
+ $$("#dn a,#mn a.nl").forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+cur))};
+addEventListener("scroll",spy,{passive:true});spy();
+
+/* ---------- Layanan + modal detail ---------- */
+const art=(s,i)=>s.img?`<img src="${s.img}" alt="${esc(s.t)}" class="w-full h-full object-cover">`:SC[i];
+$("#svc").innerHTML=SERVICES.map((s,i)=>`<div class="card flex flex-col"><div class="art rounded-2xl overflow-hidden aspect-[2/1]">${art(s,i)}</div><h3 class="${H3} mt-3 mb-1">${s.t}</h3><p class="text-sm flex-1 mb-4">${s.d}</p><div class="flex gap-2"><button class="btn-o flex-1 !px-3 !py-2 text-xs" data-det="${i}">Lihat Detail</button><a class="btn flex-1 !px-3 !py-2 text-xs" href="#daftar" data-svc="${esc(s.t)}">Daftar Layanan</a></div></div>`).join("");
+const dm=$("#dm");
+const openDet=i=>{const s=SERVICES[i],cs=COUNSELORS.filter(c=>c.k.some(x=>x.includes(s.key)));
+ $("#dmb").innerHTML=`<div class="art aspect-[2/1]">${art(s,i)}</div><div class="p-6"><h3 class="font-head font-bold text-2xl text-ink dark:text-white mb-2">${s.t}</h3><p>${s.long}</p>
+ <h4 class="${H3} mt-4 mb-1">Cocok untuk kamu yang</h4><ul class="list-disc pl-5 space-y-0.5">${s.who.map(x=>`<li>${x}</li>`).join("")}</ul>
+ <h4 class="${H3} mt-4 mb-1">Alur layanan</h4><ol class="list-decimal pl-5 space-y-0.5">${s.steps.map(x=>`<li>${x}</li>`).join("")}</ol>
+ ${cs.length?`<h4 class="${H3} mt-4 mb-1">Konselor yang menangani</h4><p>${cs.map(c=>c.n.split(",")[0]).join(", ")}</p>`:""}
+ <div class="flex flex-wrap gap-3 mt-6"><a class="btn" href="#daftar" data-svc="${esc(s.t)}" data-close>Daftar Layanan Ini</a><button class="btn-o" data-close>Tutup</button></div></div>`;
+ dm.showModal();document.body.classList.add("lock")};
+dm.addEventListener("close",()=>document.body.classList.remove("lock"));
+document.addEventListener("click",e=>{
+ const d=e.target.closest("[data-det]");if(d)return openDet(+d.dataset.det);
+ if(e.target.closest("[data-close]")||e.target===dm)dm.close();
+ const a=e.target.closest("[data-svc],[data-cns]");if(!a)return;
+ if(a.dataset.svc)$("#rl").value=a.dataset.svc;
+ if(a.dataset.cns)$("#rc").value=COUNSELORS.findIndex(c=>c.n==a.dataset.cns);
+ setTimeout(upd,0)});
+
+/* ---------- Konselor ---------- */
+$("#cns").innerHTML=COUNSELORS.map(c=>{const ini=c.n.split(" ").slice(0,2).map(x=>x[0]).join("");
+ return `<div class="card text-center"><div class="w-32 h-32 rounded-full mx-auto overflow-hidden border-4 border-soft dark:border-[#1e3563] bg-gradient-to-br from-blue-300 to-pri grid place-items-center text-white font-head font-bold text-3xl">${c.photo?`<img src="${c.photo}" alt="${esc(c.n)}" class="w-full h-full object-cover">`:ini}</div>
+ <h3 class="${H3} mt-3">${c.n}</h3><p class="text-sm mt-1"><b>Bidang:</b> ${c.b.join(", ")}</p><p class="text-xs font-bold mt-2 mb-1">Keahlian</p>
+ <div class="flex flex-wrap justify-center gap-1.5 mb-4">${c.k.map(x=>`<span class="tag">${x}</span>`).join("")}</div>
+ <a class="btn !py-2 text-xs" href="#daftar" data-cns="${esc(c.n)}">Pilih Konselor</a></div>`}).join("");
+
+/* ---------- Artikel ---------- */
+let cat="Semua",lim=4;const CATS=["Semua","Pribadi","Sosial","Belajar","Karier","Keluarga"];
+$("#tabs").innerHTML=CATS.map(c=>`<button class="tabbtn ${c=="Semua"?"on":""}" role="tab" data-c="${c}">${c=="Semua"?c:"Bidang "+c}</button>`).join("");
+const drawArt=()=>{const q=$("#q").value.toLowerCase(),l=ARTICLES.filter(a=>(cat=="Semua"||a.c==cat)&&(a.t+a.d).toLowerCase().includes(q));
+ $("#arts").innerHTML=l.slice(0,lim).map(a=>`<article class="card !p-0 overflow-hidden flex flex-col"><div class="h-28 grid place-items-center text-4xl bg-gradient-to-br from-blue-800 to-pri2">${a.i}</div><div class="p-4 flex flex-col flex-1"><span class="tag self-start mb-2">Bidang ${a.c}</span><h3 class="${H3} text-sm mb-1">${a.t}</h3><p class="text-xs flex-1 mb-3">${a.d}</p><a class="text-xs font-bold text-pri dark:text-sky-300 hover:underline" href="${a.url}" target="_blank" rel="noopener">Baca Selengkapnya →</a></div></article>`).join("")||`<p class="col-span-full text-center">Artikel tidak ditemukan. Coba kata kunci lain.</p>`;
+ $("#more").classList.toggle("hidden",l.length<=lim)};
+$("#tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;lim=4;$$("#tabs button").forEach(x=>x.classList.toggle("on",x==b));drawArt()};
+$("#q").oninput=()=>{lim=4;drawArt()};$("#more").onclick=()=>{lim+=4;drawArt()};drawArt();
+
+/* ---------- Pendaftaran -> WhatsApp konselor ---------- */
+$("#rl").innerHTML=SERVICES.map(s=>`<option>${s.t}</option>`).join("");
+$("#rc").insertAdjacentHTML("beforeend",COUNSELORS.map((c,i)=>`<option value="${i}">${c.n}</option>`).join(""));
+const wa=()=>{const n=$("#rn").value.trim(),k=$("#rk").value.trim(),p=$("#rp").value.trim(),c=COUNSELORS[$("#rc").value],to=c?c.wa:WA_ADMIN,who=c?c.n.split(",")[0]:"Nova (Admin)";
+ const msg=`Halo ${who}, saya ${n||"..."} (${k||"-"}). Saya ingin mendaftar ${$("#rl").value} secara ${$("#rm").value.toLowerCase()}.\nCerita singkat: ${p||"-"}`;
+ return{ok:n&&k,url:`https://wa.me/${to}?text=${encodeURIComponent(msg)}`,who,to}};
+function upd(){const w=wa();$("#rsend").href=w.url;$("#rnote").textContent=`Pesan akan dikirim ke ${w.who} (+${w.to}).`}
+["rn","rk","rl","rc","rm","rp"].forEach(id=>["input","change"].forEach(ev=>$("#"+id).addEventListener(ev,upd)));
+$("#rsend").addEventListener("click",e=>{if(!wa().ok){e.preventDefault();$("#rnote").textContent="Isi nama dan kontak dulu, ya."}});
+upd();
+
+/* ---------- Kontak, evaluasi, privasi ---------- */
+$("#send").onclick=()=>{const n=$("#n").value.trim(),k=$("#k").value.trim(),p=$("#p").value.trim();
+ if(!n||!p){$("#note").textContent="Isi nama dan pesan dulu, ya.";return}
+ window.open(`https://wa.me/${WA_ADMIN}?text=${encodeURIComponent(`Halo, saya ${n} (${k||"-"}).\n${p}`)}`,"_blank","noopener");
+ $("#note").textContent="Pesan dibuka di WhatsApp. Tekan kirim di sana."};
+$("#gform").href=GOOGLE_FORM_URL;
+$("#prv").innerHTML=[["🔒","Identitas Dijaga","Identitas dan informasi konseli dijaga kerahasiaannya."],["🗄️","Data untuk Layanan","Data konseli digunakan hanya untuk kepentingan pelayanan konseling."],["💬","Proses yang Jelas","Konseli diberikan penjelasan mengenai proses layanan."],["💙","Tanpa Menghakimi","Konseling dilaksanakan dengan prinsip empati, keterbukaan, dan tanpa menghakimi."],["🛡️","Kode Etik Profesi","Konselor menjaga profesionalisme sesuai kode etik profesi Bimbingan dan Konseling."],["⚠️","Pengecualian Kerahasiaan","Kerahasiaan memiliki pengecualian sesuai ketentuan etika dan hukum yang berlaku, terutama dalam kondisi berisiko keselamatan serius."]].map(p=>`<div class="card"><div class="text-2xl">${p[0]}</div><h3 class="${H3} mt-2 mb-1">${p[1]}</h3><p class="text-sm">${p[2]}</p></div>`).join("");
+</script>
+</body>
+</html>
